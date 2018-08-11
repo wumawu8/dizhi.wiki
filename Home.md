@@ -1,8 +1,30 @@
-无码屋永久域名：
+**无码屋永久域名：**
 
 wumawu.com
 
-备用域名：
+新增网址速度检测页面，可以选择最快的网址阅读 无码屋
+
+3av.us
+
+662mmm.com
+
+
+近期备用域名：
+35aa.us
+
+www.855mmm.com
+
+856mmm.com
+
+663mmm.com
+
+
+37aa.us
+
+
+
+
+
 wumawu.us
 
 36aa.us
