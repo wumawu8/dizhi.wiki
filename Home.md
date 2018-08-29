@@ -3,7 +3,7 @@
 **wumawu.com 该域名已经永久被封 不能再使用**
 
 **最新主域名：**
-**www.665mmm.com**
+**www.667mmm.com**
 
 网址找回邮件 ：wumawu888@gmail.com
 
