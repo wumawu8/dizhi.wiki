@@ -3,7 +3,7 @@
 **wumawu.com 该域名已经永久被封 不能再使用**
 
 **最新主域名：**
-**www.667mmm.com**
+**www.991ppp.com**
 
 网址找回邮件 ：wumawu888@gmail.com
 
@@ -17,28 +17,20 @@
 
 **近期备用域名：**
 
-35aa.us
-
-www.855mmm.com
-
 856mmm.com
 
-663mmm.com
+**663mmm.com**
 
+**35aa.us**
 
-37aa.us
+**888aa.vip**
 
+**66aaa.vip**
 
+**559kkk.com**
 
-36aa.us
+**991ppp.com**
 
-38aa.us
+**36aa.us**
 
-39aa.us
-
-37aa.us
-
-32aa.us
-
-
-35aa.us
+**32aa.us**
