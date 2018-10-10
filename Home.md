@@ -9,6 +9,9 @@
 
 **新增网址速度检测页面，可以选择最快的网址阅读 无码屋**
 
+38aa.us
+
+39aa.us
 
 3av.us
 
@@ -17,20 +20,19 @@
 
 **近期备用域名：**
 
-856mmm.com
+22aa.us
 
-**663mmm.com**
+mmgg.me
 
-**35aa.us**
+888aa.vip
 
-**888aa.vip**
+66aaa.vip
 
-**66aaa.vip**
+559kkk.com
 
-**559kkk.com**
+36aa.us
 
-**991ppp.com**
+35aa.us
 
-**36aa.us**
+32aa.us
 
-**32aa.us**
