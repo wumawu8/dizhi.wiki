@@ -3,22 +3,29 @@
 **wumawu.com 该域名已经永久被封 不能再使用**
 
 **最新主域名：**
+
+**7av.me**
+
 **www.991ppp.com**
 
 网址找回邮件 ：wumawu888@gmail.com
 
 **新增网址速度检测页面，可以选择最快的网址阅读 无码屋**
 
-38aa.us
-
-39aa.us
-
-3av.us
+dizhi.shop
 
 662mmm.com
 
 
 **近期备用域名：**
+
+wuma4.club
+
+wuma3.club
+
+wuma2.club
+
+wuma1.club
 
 22aa.us
 
