@@ -6,11 +6,13 @@
 
 **http://7av.me/**
 
-**www.991ppp.com**
+
 
 网址找回邮件 ：wumawu888@gmail.com
 
 **新增网址速度检测页面，可以选择最快的网址阅读 无码屋**
+
+**http://27.255.81.216/**
 
 **http://dizhi.shop/**
 
@@ -45,9 +47,8 @@ mmgg.me
 
 559kkk.com
 
-36aa.us
 
-35aa.us
+9ss.us  
 
-32aa.us
+8ss.us 
 
