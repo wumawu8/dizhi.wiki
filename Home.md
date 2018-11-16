@@ -4,7 +4,7 @@
 
 **最新主域名：**
 
-**http://7av.me/**
+**http://77x.us/**
 
 
 
@@ -29,26 +29,10 @@
 
 **近期备用域名：**
 
-wuma4.club
+**779kkk.com**
 
-wuma3.club
+**775kkk.com**
 
-wuma2.club
+**885kkk.com**
 
-wuma1.club
-
-22aa.us
-
-mmgg.me
-
-888aa.vip
-
-66aaa.vip
-
-559kkk.com
-
-
-9ss.us  
-
-8ss.us 
 
