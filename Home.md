@@ -5,26 +5,47 @@
 **最新主域名 新增欧洲线路 速度极快：**
 
 22av.us
+
 22pp.us
+
 33av.us
+
 4ww.us
+
 55av.us
+
 55ma.us
+
 66aa.us
+
 66pp.us
+
 77pp.us
+
 88aa.us
+
 88av.us
+
 88pp.us
+
 99aa.us
+
 99av.us
+
 99pp.us
+
 9tt.us
+
 nn8.us
+
 pp3.us
+
 pp7.us
+
 pp8.us
+
 tututu.us
+
 vv5.us
 
 
