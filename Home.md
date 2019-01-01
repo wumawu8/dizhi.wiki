@@ -2,24 +2,30 @@
 
 **wumawu.com 该域名已经永久被封 不能再使用**
 
-**最新主域名：**
+**最新主域名 新增欧洲线路 速度极快：**
 
-mm23.us
-
-mm56.us
-
-mm78.us
-
-mm89.us
-
-mm67.us
-
-gg89.us
-
-gg78.us
-
-gg56.us
-
+22av.us
+22pp.us
+33av.us
+4ww.us
+55av.us
+55ma.us
+66aa.us
+66pp.us
+77pp.us
+88aa.us
+88av.us
+88pp.us
+99aa.us
+99av.us
+99pp.us
+9tt.us
+nn8.us
+pp3.us
+pp7.us
+pp8.us
+tututu.us
+vv5.us
 
 
 
@@ -28,13 +34,22 @@ gg56.us
 
 **新增网址速度检测页面，可以选择最快的网址阅读 无码屋**
 
-**http://107.148.216.145/**
+dzdz.us	
+dz8.us	
 
-**http://27.255.81.216/**
+dz6.us	
 
-**http://dizhi.shop/**
+dz8.me	
 
-**http://104.148.41.134/**
+dz7.me	
+
+dz3.me	
+
+dzdz.me	
+
+ddzz.me	
+
+dz5.me
 
 88666.ml
 
