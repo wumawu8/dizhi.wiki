@@ -4,63 +4,40 @@
 
 **最新主域名 新增欧洲线路 速度极快：**
 
-ga5.us
+wuma5.xyz
 
-hw9.us
+wuma2.xyz
 
-ac6.us
+wuma3.xyz
 
-mq3.us
+wuma4.xyz
 
-wp5.us
+wuma6.xyz
 
-fs2.us
+wuma7.xyz
 
-mz2.us
+wuma8.xyz
 
-9wm.us
+wuma9.xyz
 
+9wuma.xyz
 
+8wuma.xyz
 
-wuma.us
+7wuma.xyz
 
-wm5.us
+6wuma.xyz
+
+5wuma.xyz
+
+3wuma.xyz
+
+2wuma.xyz
+
+1wuma.xyz
+
+4wuma.xyz
+
 网址找回邮件 ：wumawu888@gmail.com
-
-**新增网址速度检测页面，可以选择最快的网址阅读 无码屋**
-
-dzdz.us	
-dz8.us	
-
-dz6.us	
-
-dz8.me	
-
-dz7.me	
-
-dz3.me	
-
-dzdz.me	
-
-ddzz.me	
-
-dz5.me
-
-88666.ml
-
-88666.ga
-
-88666.cf
-
-662mmm.com
-
-
-**近期备用域名：**
-
-**779kkk.com**
-
-**775kkk.com**
-
-**885kkk.com**
 
 
