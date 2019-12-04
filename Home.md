@@ -13,11 +13,6 @@
 
 **ys89.xyz**
 
-
-==========
-3wuma.xyz
-
-
 4wuma.xyz
 
 
